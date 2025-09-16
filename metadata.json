@@ -1,0 +1,5 @@
+{
+  "name": "Restaurant Menu Management System",
+  "description": "A comprehensive and responsive restaurant management system. Admins can manage categories, products, and business information. Customers can browse the menu by category. The application is localized for Turkish.",
+  "requestFramePermissions": []
+}
